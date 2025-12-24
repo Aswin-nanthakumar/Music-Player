@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Music Player</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <aside class="sidebar">
+    <h1>🎷 <span>Aswin Player</span></h1>
+
+    <ul class="playlist">
+      <li class="active">En Veetula</li>
+      <li>Oh Penne</li>
+      <li>Oxygen</li>
+      <li>Yaangi</li>
+    </ul>
+  </aside>
+
+  
+  <main class="player">
+
+   
+    <input type="checkbox" id="play-toggle">
+    <input type="checkbox" id="like-toggle">
+
+  
+    <div class="album">
+      <img src="song-logo.webp" alt="Album">
+    </div>
+
+    
+    <div class="track-info">
+      <h2>En Veetula</h2>
+      <p>Song by Siddharth Vipin Gaana Bala</p>
+    </div>
+
+    
+    <div class="like-section">
+      <label for="like-toggle" class="like-btn"></label>
+      <span class="like-count"></span>
+    </div>
+
+
+    <div class="progress-row">
+  <span class="time-start">
+    0:10<span class="seconds"></span>
+  </span>
+
+  <div class="progress-bar">
+    <div class="progress"></div>
+  </div>
+
+  <span>5:45</span>
+</div>
+
+
+ 
+    <div class="controls">
+      <span class="btn">⏮</span>
+      <label for="play-toggle" class="btn play-btn"></label>
+      <span class="btn">⏭</span>
+    </div>
+
+
+    <div class="volume">
+      🔊
+      <input type="range">
+    </div>
+
+  </main>
+
+</div>
+
+</body>
+</html>
